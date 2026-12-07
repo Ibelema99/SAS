@@ -163,8 +163,8 @@ set logreg.Default_On_Payment;
 		else Purposre_Credit_Taken_dummy_1 = 0;
 	if Purposre_Credit_Taken eq 'A41' then Purposre_Credit_Taken_dummy_2 = 1; 
 		else Purposre_Credit_Taken_dummy_2 = 0;
-	if Purposre_Credit_Taken eq 'A410' then Purposre_Credit_Taken_dummy_1 = 1; 
-		else Purposre_Credit_Taken_dummy_1 = 0;
+	if Purposre_Credit_Taken eq 'A410' then Purposre_Credit_Taken_dummy_7 = 1; 
+		else Purposre_Credit_Taken_dummy_7 = 0;
 	if Purposre_Credit_Taken eq 'A42' then Purposre_Credit_Taken_dummy_3 = 1; 
 		else Purposre_Credit_Taken_dummy_3 = 0;	
 	if Purposre_Credit_Taken eq 'A45' then Purposre_Credit_Taken_dummy_4 = 1; 
@@ -264,7 +264,7 @@ run;
 				Credit_History_dummy_2 Credit_History_dummy_3 Credit_History_dummy_4 
 				Purposre_Credit_Taken_dummy_1 Purposre_Credit_Taken_dummy_2 
 				Purposre_Credit_Taken_dummy_3 Purposre_Credit_Taken_dummy_4 
-				Purposre_Credit_Taken_dummy_5 Purposre_Credit_Taken_dummy_6 
+				Purposre_Credit_Taken_dummy_5 Purposre_Credit_Taken_dummy_6 Purposre_Credit_Taken_dummy_7 
 				Credit_Amount Savings_Acc_dummy_1 Savings_Acc_dummy_2 
 				Savings_Acc_dummy_3 Savings_Acc_dummy_4 
 				Yrs_At_Present_Emp_dummy_1 Yrs_At_Present_Emp_dummy_2 
